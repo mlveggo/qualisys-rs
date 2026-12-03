@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.2.2](https://github.com/mlveggo/qualisys-rs/compare/v0.2.1...v0.2.2) - 2026-12-03
+
+### Other
+
+- *(deps)* bump env_logger from 0.11.11 to 0.11.12
+- *(deps)* bump go.einride.tech/sage from 0.418.0 to 0.436.1 in /.sage
+
 ## [0.2.1](https://github.com/mlveggo/qualisys-rs/compare/v0.2.0...v0.2.1) - 2026-09-21
 
 ### Other
