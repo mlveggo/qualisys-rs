@@ -2,4 +2,4 @@ module .sage
 
 go 1.26.11
 
-require go.einride.tech/sage v0.460.0
+require go.einride.tech/sage v0.465.0
